@@ -91,6 +91,45 @@ footer { padding: 28px 0 40px; font-size: 13px; color: var(--muted); text-align:
   .cards, .skills, .edu { grid-template-columns: 1fr; }
   section { padding: 56px 0; }
 }
+
+/* Project showcase */
+.hero h1 { margin-bottom: 14px; }
+.edu-strip { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--muted); }
+.edu-strip b { color: var(--ink); font-weight: 600; }
+.edu-strip .sep { color: var(--line); }
+.course { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.course span { font-size: 12.5px; padding: 3px 9px; border: 1px solid var(--line); border-radius: 99px; background: var(--panel); color: var(--muted); }
+
+.feature { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; padding: 56px 0; border-top: 1px solid var(--line); }
+.feature:first-of-type { border-top: 0; padding-top: 8px; }
+.feature:nth-of-type(even) .shot { order: 2; }
+.shot { aspect-ratio: 4 / 3; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
+.shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.shot.empty { display: grid; place-items: center; background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 22px 22px; position: relative; }
+.shot.empty::before, .shot.empty::after { content: ''; position: absolute; background: var(--line); }
+.shot.empty::before { left: 12%; right: 12%; top: 50%; height: 1px; }
+.shot.empty::after { top: 14%; bottom: 14%; left: 50%; width: 1px; }
+.shot.empty span { position: relative; z-index: 1; font: 500 12px 'JetBrains Mono', monospace; color: var(--muted); background: var(--bg); padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; letter-spacing: .04em; }
+.feature .k { font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+.feature h3 { font-size: clamp(24px, 3vw, 32px); letter-spacing: -.025em; line-height: 1.15; margin: 8px 0 16px; }
+.story { display: grid; gap: 10px; }
+.story p { margin: 0; color: var(--muted); }
+.story b { color: var(--ink); font-weight: 600; margin-right: 4px; }
+.metrics { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 20px; }
+.metrics div b { display: block; font-size: 28px; letter-spacing: -.02em; color: var(--ink); }
+.metrics div span { font-size: 13px; color: var(--muted); }
+
+.timeline { display: grid; gap: 0; }
+.tl { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 14px 0; border-top: 1px dashed var(--line); }
+.tl:first-child { border-top: 0; }
+.tl .when { font-size: 13px; color: var(--muted); padding-top: 2px; }
+.tl .what b { font-weight: 600; }
+.tl .what span { color: var(--muted); }
+@media (max-width: 760px) {
+  .feature { grid-template-columns: 1fr; gap: 22px; padding: 40px 0; }
+  .feature:nth-of-type(even) .shot { order: 0; }
+  .tl { grid-template-columns: 1fr; gap: 2px; }
+}
 </style>
 </head>
 <body>
@@ -98,9 +137,8 @@ footer { padding: 28px 0 40px; font-size: 13px; color: var(--muted); text-align:
 <nav><div class="wrap">
   <a class="name" href="#">Ingram Brady</a>
   <ul>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#timeline">Timeline</a></li>
     <li><a href="#skills">Skills</a></li>
   </ul>
 </div></nav>
@@ -113,109 +151,124 @@ footer { padding: 28px 0 40px; font-size: 13px; color: var(--muted); text-align:
     <a class="btn primary" href="mailto:ingram.w.brady@gmail.com">Email me</a>
     <a class="btn" href="https://www.linkedin.com/in/ingram-brady/" target="_blank" rel="noopener">LinkedIn</a>
   </div>
+  <div class="edu-strip" id="education">
+    <span><b>Oregon State University</b></span>
+    <span>Honors B.S. Mechanical Engineering, Aerospace Focus</span>
+    <span>Expected June 2028</span>
+    <span>GPA 3.92 / 4.00</span>
+    <span>Dean&#39;s List all semesters</span><span>Presidential Scholarship</span><span>IB Diploma Scholarship</span>
+    <span>Pi Tau Sigma honor society</span>
+  </div>
+  <div class="course"><span>Statics</span><span>Dynamics</span><span>Control systems</span><span>Thermodynamics</span><span>Introduction to design</span><span>Mechanical component design</span><span>Mechanics of materials</span><span>Linear algebra</span></div>
 </div></header>
 
 <main>
-<section id="education"><div class="wrap">
-  <h2>Education</h2>
-  <div class="edu">
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  
+  <article class="feature">
+    <div class="shot empty"><span>Springs and dampers redesign · photo coming</span></div>
     <div>
-      <h3>Oregon State University</h3>
-      <div class="muted">Honors B.S. Mechanical Engineering, Aerospace Focus · Expected June 2028</div>
-      <ul>
-        <li>GPA 3.92 / 4.00</li>
-        <li>Dean&#39;s List all semesters</li><li>Presidential Scholarship</li><li>IB Diploma Scholarship</li>
-        <li>Pi Tau Sigma International Mechanical Engineering Honor Society (Nov 2024 – Present)</li>
-      </ul>
+      <div class="k">Global Formula Racing · 2027 car</div>
+      <h3>Springs and dampers redesign</h3>
+      <div class="story">
+        <p><b>The challenge</b>Cut mass and part count in the 2027 car&#39;s springs and dampers system without losing stiffness or stability.</p>
+        <p><b>What I did</b>I built a first-principles suspension loads calculator and a fully parametric CAD model. ANSYS static structural runs showed the bellcranks were stiffness limited, so I switched them to steel. Euler buckling checks covered the system.</p>
+        <p><b>Result</b>Mass dropped by around 30% and part count by around 50%, and rear suspension work now targets another 0.75-1.25 kg.</p>
+      </div>
+      <div class="metrics"><div><b>~-30%</b><span>Mass reduction</span></div><div><b>~-50%</b><span>Part count</span></div><div><b>0.75-1.25 kg</b><span>Rear weight target</span></div></div>
     </div>
-    
+  </article>
+  
+  <article class="feature">
+    <div class="shot empty"><span>Manual and autonomous steering redesign · photo coming</span></div>
     <div>
-      <h4 style="margin:0 0 10px">Relevant coursework</h4>
-      <div class="chips"><span>Statics</span><span>Dynamics</span><span>Control systems</span><span>Thermodynamics</span><span>Introduction to design</span><span>Mechanical component design</span><span>Mechanics of materials</span><span>Linear algebra</span></div>
+      <div class="k">Global Formula Racing · 2026 car</div>
+      <h3>Manual and autonomous steering redesign</h3>
+      <div class="story">
+        <p><b>The challenge</b>Rebuild the steering system for manual and autonomous driving under strict rulebook constraints and a $2,000 fabrication budget.</p>
+        <p><b>What I did</b>I led a 2-person team that redesigned about 70% of the system around a top-down Siemens NX skeleton model. ANSYS showed excessive deflection, so we added a support. I sized the autonomous actuator from its motor envelope, machined the steering rack and a spare, and drew 20+ GD&amp;T drawings.</p>
+        <p><b>Result</b>Steering weight fell 8%, coordination with aero and chassis added about 10 competition points, and the team won overall for the second straight year.</p>
+      </div>
+      <div class="metrics"><div><b>-8%</b><span>Steering weight</span></div><div><b>~70%</b><span>System redesigned</span></div><div><b>~+10 pts</b><span>Competition score</span></div></div>
     </div>
-    
-  </div>
+  </article>
+  
+  <article class="feature">
+    <div class="shot empty"><span>Driver ergonomics and validation rig · photo coming</span></div>
+    <div>
+      <div class="k">Global Formula Racing · 2025 car</div>
+      <h3>Driver ergonomics and validation rig</h3>
+      <div class="story">
+        <p><b>The challenge</b>Fit drivers properly in the 2025 FSAE Electric car and prepare them for competition while holding a tight weight goal.</p>
+        <p><b>What I did</b>I led driver ergonomics, designing and making custom foam seat inserts. I also engineered a validation rig for chassis development, then added a steering wheel, pedals and a representative car model to turn it into the driver-training tool.</p>
+        <p><b>Result</b>The seat inserts came in under 500 g, and the car placed 1st overall.</p>
+      </div>
+      <div class="metrics"><div><b>&lt;500 g</b><span>Seat insert weight</span></div><div><b>1st</b><span>Overall, 2025</span></div></div>
+    </div>
+  </article>
+  
+  <article class="feature">
+    <div class="shot empty"><span>Actuator force-displacement modeling · photo coming</span></div>
+    <div>
+      <div class="k">ATAMI · Summer 2026</div>
+      <h3>Actuator force-displacement modeling</h3>
+      <div class="story">
+        <p><b>The challenge</b>Predict how an electromagnetic actuator&#39;s force changes with displacement.</p>
+        <p><b>What I did</b>I developed first-principles electromagnetic models for the force-displacement curves. I simulated magnetic fields and flux density in MATLAB and FEMM.</p>
+        <p><b>Result</b>The work produced predicted force-displacement curves backed by magnetic field and flux density simulations.</p>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="feature">
+    <div class="shot empty"><span>Race marshal at Portland International Raceway · photo coming</span></div>
+    <div>
+      <div class="k">Friends of PIR · Summer 2024</div>
+      <h3>Race marshal at Portland International Raceway</h3>
+      <div class="story">
+        <p><b>The challenge</b>Keep flagging and communications clear and safe at major race events.</p>
+        <p><b>What I did</b>I handled flagging and communications at the 2024 IndyCar Grand Prix of Portland and at SVRA/Trans-Am events. I also worked as a pit marshal for the 2024 Rose Cup.</p>
+        <p><b>Result</b>Supported on-track safety at professional racing events, building a view of motorsport operations from the track side.</p>
+      </div>
+      
+    </div>
+  </article>
+  
 </div></section>
 
-
-<section id="experience"><div class="wrap">
-  <h2>Experience</h2>
-  
-  
-  <div class="role">
-    <div class="head">
-      <h3>Springs and Dampers Lead <span class="tag">Current</span></h3>
+<section id="timeline"><div class="wrap">
+  <h2>Timeline</h2>
+  <div class="timeline">
+    
+    <div class="tl">
       <div class="when mono">Jul 2026 – Present</div>
+      <div class="what"><b>Springs and Dampers Lead</b> <span>· Global Formula Racing · FSAE and Formula Student team</span></div>
     </div>
-    <div class="org">Global Formula Racing · FSAE and Formula Student team · Corvallis, OR</div>
-    <ul><li>Lead design and manufacturing of the 2027 vehicle&#39;s springs and dampers system.</li><li>Cut mass about 30% and part count about 50% in the springs and dampers design.</li><li>Ran ANSYS static structural and Euler buckling analyses; switched bellcranks to steel after finding stiffness limits.</li><li>Built a first-principles suspension loads calculator and fully parametric CAD model; mentored incoming steering lead.</li></ul>
-  </div>
-  
-  <div class="role">
-    <div class="head">
-      <h3>Undergraduate Research Assistant</h3>
+    
+    <div class="tl">
       <div class="when mono">Jun 2026 – Aug 2026</div>
+      <div class="what"><b>Undergraduate Research Assistant</b> <span>· ATAMI · Manufacturing Process Control Laboratory</span></div>
     </div>
-    <div class="org">ATAMI · Manufacturing Process Control Laboratory · Corvallis, OR</div>
-    <ul><li>Developed first-principles electromagnetic models to predict actuator force-displacement curves.</li><li>Simulated magnetic fields and flux density using MATLAB and FEMM.</li></ul>
-  </div>
-  
-  <div class="role">
-    <div class="head">
-      <h3>Steering Lead</h3>
+    
+    <div class="tl">
       <div class="when mono">Jul 2025 – Jul 2026</div>
+      <div class="what"><b>Steering Lead</b> <span>· Global Formula Racing · FSAE and Formula Student team</span></div>
     </div>
-    <div class="org">Global Formula Racing · FSAE and Formula Student team · Corvallis, OR</div>
-    <ul><li>Led a 2-person team building manual and autonomous steering for the 2026 vehicle, which won first overall.</li><li>Redesigned about 70% of the steering system under rulebook constraints, cutting weight 8%.</li><li>Added a support after ANSYS static sims showed excessive deflection in the full steering system.</li><li>Built a top-down Siemens NX skeleton model and authored 20+ GD&amp;T drawings; managed $2,000 shop budget.</li></ul>
-  </div>
-  
-  <div class="role">
-    <div class="head">
-      <h3>Ergonomics Systems Engineer</h3>
+    
+    <div class="tl">
       <div class="when mono">Feb 2024 – Jul 2025</div>
+      <div class="what"><b>Ergonomics Systems Engineer</b> <span>· Global Formula Racing · FSAE and Formula Student team</span></div>
     </div>
-    <div class="org">Global Formula Racing · FSAE and Formula Student team · Corvallis, OR</div>
-    <ul><li>Led driver ergonomics for the 2025 FSAE Electric vehicle, which placed 1st overall.</li><li>Designed and manufactured custom foam seat inserts under the 500 g weight goal.</li><li>Engineered an ergonomics validation rig for future chassis development, then adapted it into the primary driver-training tool.</li></ul>
-  </div>
-  
-  <div class="role">
-    <div class="head">
-      <h3>Race Marshal (Volunteer)</h3>
+    
+    <div class="tl">
       <div class="when mono">Jun 2024 – Aug 2024</div>
+      <div class="what"><b>Race Marshal (Volunteer)</b> <span>· Friends of PIR - Portland International Raceway</span></div>
     </div>
-    <div class="org">Friends of PIR - Portland International Raceway · Portland, OR</div>
-    <ul><li>Handled flagging and communications for the 2024 IndyCar Grand Prix of Portland and SVRA/Trans-Am events.</li><li>Served as pit marshal for the 2024 Rose Cup.</li></ul>
+    
   </div>
-  
-
 </div></section>
-
-
-<section id="projects"><div class="wrap">
-  <h2>Projects</h2>
-  
-  
-  <div class="role">
-    <div class="head">
-      <h3>Racing Simulator</h3>
-      <div class="when mono">Jul 2024 – Sep 2024</div>
-    </div>
-    <div class="org">Personal project</div>
-    <ul><li>Designed and fabricated a racing simulator rig for under $80.</li><li>Fully modeled the structure, fasteners, seat, monitor, wheel, and pedals in Fusion 360.</li><li>Used CAD-driven material sizing to define exact cut sizes before fabrication, minimizing waste and cost.</li></ul>
-  </div>
-  
-  <div class="role">
-    <div class="head">
-      <h3>FDM 3D Printer Upgrades</h3>
-      <div class="when mono">Dec 2022 – Sep 2024</div>
-    </div>
-    <div class="org">Personal project</div>
-    <ul><li>Upgraded an Ender 3 Pro with wireless OctoPrint control and a self-printed direct-drive extruder.</li><li>3D printed fixtures to hold and align parts during racing simulator fabrication.</li></ul>
-  </div>
-  
-
-</div></section>
-
 
 <section id="skills"><div class="wrap">
   <h2>Skills</h2>
@@ -223,9 +276,9 @@ footer { padding: 28px 0 40px; font-size: 13px; color: var(--muted); text-align:
     
     <div><h4>CAD &amp; Documentation</h4><div class="chips"><span>Siemens NX (advanced assemblies, top-down design)</span><span>Fusion 360</span><span>GD&amp;T</span><span>Engineering drawings</span><span>Parametric CAD</span><span>Skeleton geometry</span></div></div>
     
-    <div><h4>Analysis &amp; Simulation</h4><div class="chips"><span>Hand calculations</span><span>ANSYS FEA (static structural)</span><span>FMEA</span><span>MATLAB</span><span>FEMM</span><span>First-principles modeling</span><span>Euler buckling analysis</span><span>Actuator sizing</span></div></div>
+    <div><h4>Analysis &amp; Simulation</h4><div class="chips"><span>Hand calculations</span><span>ANSYS FEA (static structural)</span><span>FMEA</span><span>MATLAB</span><span>FEMM</span><span>First-principles modeling</span><span>Euler buckling analysis</span><span>Actuator sizing (motor envelope method)</span><span>Material selection for stiffness-limited parts</span></div></div>
     
-    <div><h4>Manufacturing &amp; Testing</h4><div class="chips"><span>Manual mill and lathe</span><span>Tolerance stack-up</span><span>3D printing (FDM)</span><span>Tensile testing (ISO 898)</span><span>Design for manufacturability</span><span>Fixture design</span><span>Machining steering racks and custom bolts</span></div></div>
+    <div><h4>Manufacturing &amp; Testing</h4><div class="chips"><span>Manual mill and lathe</span><span>Tolerance stack-up</span><span>3D printing (FDM)</span><span>Tensile testing (ISO 898)</span><span>Design for manufacturability</span><span>Fixture design</span></div></div>
     
     <div><h4>Programming &amp; Data</h4><div class="chips"><span>Python</span><span>Excel</span><span>Google Sheets</span></div></div>
     
@@ -233,7 +286,6 @@ footer { padding: 28px 0 40px; font-size: 13px; color: var(--muted); text-align:
     
   </div>
 </div></section>
-
 </main>
 
 <footer>© 2026 Ingram Brady · <a href="mailto:ingram.w.brady@gmail.com">ingram.w.brady@gmail.com</a></footer>
