@@ -103,6 +103,8 @@ footer { padding: 28px 0 40px; font-size: 13px; color: var(--muted); text-align:
 .feature:nth-of-type(even) .shot { order: 2; }
 .shot { aspect-ratio: 4 / 3; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
 .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.shot.contain { background: var(--tint); }
+.shot.contain img { object-fit: contain; }
 .shot.empty { display: grid; place-items: center; background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 22px 22px; position: relative; }
 .shot.empty::before, .shot.empty::after { content: ''; position: absolute; background: var(--line); }
 .shot.empty::before { left: 12%; right: 12%; top: 50%; height: 1px; }
@@ -170,79 +172,83 @@ footer { padding: 28px 0 40px; font-size: 13px; color: var(--muted); text-align:
       <div class="k">Global Formula Racing · 2027 car</div>
       <h3>Springs and dampers redesign</h3>
       <div class="story">
-        <p><b>The challenge</b>Lead the springs and dampers system for the 2027 vehicle, including a rear suspension weight reduction target of 0.75-1.25 kg.</p>
-        <p><b>What I did</b>I built a first-principles loads calculator and a fully parametric CAD model of the system. I ran ANSYS static structural and Euler buckling analyses while optimizing the rear suspension.</p>
-        <p><b>Result</b>The design cut mass by around 30 percent and part count by around 50 percent.</p>
+        <p><b>The challenge</b>Redesign the 2027 car&#39;s springs and dampers, with a rear suspension weight reduction target of 0.75-1.25 kg.</p>
+        <p><b>What I did</b>I built a first-principles loads calculator and a fully parametric CAD model of the system, then checked designs with ANSYS static structural and Euler buckling analysis. I also mentored the incoming steering lead.</p>
+        <p><b>Result</b>The redesign cut mass by around 30% and part count by around 50%.</p>
       </div>
       <div class="metrics"><div><b>~30%</b><span>Mass reduction</span></div><div><b>~50%</b><span>Part count reduction</span></div><div><b>0.75-1.25 kg</b><span>Rear weight target</span></div></div>
     </div>
   </article>
   
   <article class="feature">
-    <div class="shot empty"><span>Manual and autonomous steering redesign · photo coming</span></div>
+    <div class="shot contain"><img src="images/gfr-steer.jpg" alt="Manual and autonomous steering redesign" loading="lazy"></div>
+    
     <div>
       <div class="k">Global Formula Racing · 2026 car</div>
       <h3>Manual and autonomous steering redesign</h3>
       <div class="story">
-        <p><b>The challenge</b>Design, build and integrate manual and autonomous steering systems for the 2026 vehicle under strict rulebook constraints.</p>
-        <p><b>What I did</b>I redesigned about 70% of the system and coordinated with aero and chassis teams. ANSYS static studies showed excessive deflection, so I added a support. Bellcrank, spring and damper studies showed stiffness limits, so I switched to steel. A clevis study showed weak spots, and I added material there.</p>
-        <p><b>Result</b>Steering weight dropped 8%, and the team earned its second consecutive overall first place in 2026.</p>
+        <p><b>The challenge</b>Redesign the manual and autonomous steering systems for the 2026 car under strict rulebook constraints.</p>
+        <p><b>What I did</b>I redesigned about 70% of the system using a top-down Siemens NX model with skeleton geometry. ANSYS static structural runs showed excessive deflection, so I added a support; clevis analysis showed weak spots, so I added material.</p>
+        <p><b>Result</b>Steering weight fell 8%, and the team earned its second consecutive first-place overall finish in 2026.</p>
       </div>
-      <div class="metrics"><div><b>-8%</b><span>Steering weight</span></div><div><b>~70%</b><span>System redesigned</span></div><div><b>20+</b><span>Drawings with GD&amp;T</span></div></div>
+      <div class="metrics"><div><b>-8%</b><span>Steering weight</span></div><div><b>~70%</b><span>System redesigned</span></div><div><b>20+</b><span>GD&amp;T drawings</span></div></div>
     </div>
   </article>
   
   <article class="feature">
-    <div class="shot empty"><span>Steering wheel manufacturing · photo coming</span></div>
+    <div class="shot cover"><img src="images/gfr-wheel.jpg" alt="Steering wheel manufacturing" loading="lazy"></div>
+    
     <div>
       <div class="k">Global Formula Racing · 2024-2025 season</div>
       <h3>Steering wheel manufacturing</h3>
       <div class="story">
-        <p><b>The challenge</b>Manufacture the steering wheel for the 2025 car as a freshman.</p>
-        <p><b>What I did</b>I took charge of manufacturing the steering wheel for the team.</p>
-        <p><b>Result</b>The wheel was built as a freshman responsibility on a car that placed 1st overall in 2025.</p>
+        <p><b>The challenge</b>Take charge of manufacturing the car&#39;s steering wheel as a freshman.</p>
+        <p><b>What I did</b>I took charge of manufacturing the steering wheel as a freshman on the team.</p>
+        <p><b>Result</b>The steering wheel was manufactured under my responsibility during my freshman season.</p>
       </div>
       
     </div>
   </article>
   
   <article class="feature">
-    <div class="shot empty"><span>Molded foam seat inserts · photo coming</span></div>
+    <div class="shot cover"><img src="images/gfr-seat.jpg" alt="Molded foam seat inserts" loading="lazy"></div>
+    
     <div>
       <div class="k">Global Formula Racing · 2024-2025 season</div>
       <h3>Molded foam seat inserts</h3>
       <div class="story">
-        <p><b>The challenge</b>Make custom seat inserts for the 2025 FSAE Electric vehicle that meet an aggressive weight goal of under 500 g.</p>
-        <p><b>What I did</b>I designed and manufactured custom molded foam seat inserts for the driver.</p>
-        <p><b>Result</b>The inserts met the under 500 g weight goal.</p>
+        <p><b>The challenge</b>Make custom seat inserts for the 2025 FSAE Electric vehicle against an aggressive weight goal of under 500 g.</p>
+        <p><b>What I did</b>I designed and manufactured custom molded foam seat inserts for the car.</p>
+        <p><b>Result</b>The inserts met the weight goal of under 500 g.</p>
       </div>
-      <div class="metrics"><div><b>&lt;500 g</b><span>Insert weight goal</span></div></div>
+      <div class="metrics"><div><b>&lt;500 g</b><span>Insert weight goal met</span></div></div>
     </div>
   </article>
   
   <article class="feature">
-    <div class="shot empty"><span>Driver ergonomics validation rig · photo coming</span></div>
+    <div class="shot contain"><img src="images/gfr-ergo.jpg" alt="Ergonomics validation rig" loading="lazy"></div>
+    
     <div>
       <div class="k">Global Formula Racing · 2025 car</div>
-      <h3>Driver ergonomics validation rig</h3>
+      <h3>Ergonomics validation rig</h3>
       <div class="story">
-        <p><b>The challenge</b>Lead driver ergonomics for the 2025 FSAE Electric vehicle and give the team a way to test fit.</p>
-        <p><b>What I did</b>I engineered an ergonomics validation rig, then adapted it with a steering wheel, pedals and a representative car model to serve as the primary driver-training tool.</p>
-        <p><b>Result</b>The rig became a test ground for future chassis development and the driver-training tool for a car that placed 1st overall.</p>
+        <p><b>The challenge</b>Lead driver ergonomics for the 2025 FSAE Electric vehicle.</p>
+        <p><b>What I did</b>I engineered an ergonomics validation rig as a test ground for future chassis development, then adapted it with a steering wheel, pedals, and a representative car model.</p>
+        <p><b>Result</b>The rig became the primary driver-training tool for competition, and the car placed 1st overall.</p>
       </div>
-      <div class="metrics"><div><b>1st</b><span>Overall, 2025</span></div></div>
+      <div class="metrics"><div><b>1st</b><span>Overall competition finish</span></div></div>
     </div>
   </article>
   
   <article class="feature">
-    <div class="shot empty"><span>Actuator force-displacement modeling · photo coming</span></div>
+    <div class="shot empty"><span>Actuator electromagnetic modeling · photo coming</span></div>
     <div>
       <div class="k">ATAMI · Summer 2026</div>
-      <h3>Actuator force-displacement modeling</h3>
+      <h3>Actuator electromagnetic modeling</h3>
       <div class="story">
         <p><b>The challenge</b>Predict actuator force-displacement curves using electromagnetic models.</p>
-        <p><b>What I did</b>I developed first-principles electromagnetic models, and simulated magnetic fields and flux density in MATLAB and FEMM.</p>
-        <p><b>Result</b>The models produced predicted force-displacement curves for the actuators, supported by field and flux density simulations.</p>
+        <p><b>What I did</b>I developed first-principles electromagnetic models and simulated magnetic fields and flux density using MATLAB and FEMM.</p>
+        <p><b>Result</b>The models predicted actuator force-displacement curves from first principles, supported by field and flux density simulations.</p>
       </div>
       
     </div>
